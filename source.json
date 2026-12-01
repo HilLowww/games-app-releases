@@ -6,12 +6,12 @@
       "name": "Games App",
       "bundleIdentifier": "com.hillowwwgamesApp",
       "developerName": "HilLowww",
-      "version": "1.0.7",
-      "versionDate": "2026-11-29T14:36:05Z",
-      "downloadURL": "https://github.com/HilLowww/games-app-releases/releases/download/v1.0.7/app.ipa",
+      "version": "1.0.8",
+      "versionDate": "2026-12-01T02:26:38Z",
+      "downloadURL": "https://github.com/HilLowww/games-app-releases/releases/download/v1.0.8/app.ipa",
       "localizedDescription": "Games App",
       "iconURL": "https://raw.githubusercontent.com/HilLowww/games-app-releases/main/icon.png",
-      "size": 14162215
+      "size": 14199780
     }
   ]
 }
